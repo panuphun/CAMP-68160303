@@ -239,9 +239,7 @@ body {
     <!-- ช่องทางติดต่อ -->
     <div class="contact">
         <h2>ช่องทางการติดต่อ</h2>
-
-        <a href="https://mail.google.com/" target="_blank">
-            Gmail
+        <a href="mailto:
            target="_blank">
             68160303@go.buu.ac.th
         </a>
