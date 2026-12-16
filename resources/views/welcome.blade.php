@@ -61,8 +61,8 @@ body {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    object-position: center;
     border-radius: 15px;
-    background: #ddd;
 }
 
 .profile-info h2 {
@@ -188,7 +188,7 @@ body {
     <div class="profile">
 
         <img
-            src="profile.jpg"
+            src="{{ asset('images/7139001301.jpg') }}"
             alt="รูปโปรไฟล์"
             class="profile-img"
         >
@@ -197,9 +197,9 @@ body {
             <h2>แนะนำตัว</h2>
 
             <div class="info-box">
-                ชื่อ : ชื่อ - นามสกุล<br>
-                เกิด : วัน เดือน ปี<br>
-                อายุ : อายุ ปี<br>
+                ชื่อ : นายภาณุพันธ์ ประกอบกิจ<br>
+                เกิด : 29 มกราคม 2549<br>
+                อายุ : 22 ปี<br>
                 สัญชาติ : ไทย
             </div>
         </div>
@@ -214,10 +214,10 @@ body {
 
             <div class="detail-box">
                 <ul>
-                    <li>ถ่ายภาพ</li>
-                    <li>วาดรูป</li>
-                    <li>อ่านหนังสือ</li>
-                    <li>เล่นดนตรี</li>
+                    <li>เล่นเกม</li>
+                    <li>ดูหนัง</li>
+                    <li>อ่านการ์ตูน</li>
+                    <li>ว่ายน้ำ</li>
                 </ul>
             </div>
         </div>
@@ -228,7 +228,8 @@ body {
             <div class="detail-box dream">
                 <p>
                     อยากเป็น<br>
-                    อาชีพในฝัน
+                    คนเขียนโปรแกรม<br>
+                    และนักพัฒนาเว็บไซต์
                 </p>
             </div>
         </div>
@@ -239,9 +240,10 @@ body {
     <div class="contact">
         <h2>ช่องทางการติดต่อ</h2>
 
-        <a href="https://instagram.com/"
+        <a href="https://mail.google.com/" target="_blank">
+            Gmail
            target="_blank">
-            @yourwebsite
+            68160303@go.buu.ac.th
         </a>
     </div>
 
