@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="th">
@@ -251,3 +252,6 @@ body {
 
 </body>
 </html>
+=======
+<h1>ugiytkju</h1>
+>>>>>>> 2a05044c5e6083d0c743015b6c3d6f86eff3260b
