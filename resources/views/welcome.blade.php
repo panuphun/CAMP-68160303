@@ -240,8 +240,7 @@ body {
     <div class="contact">
         <h2>ช่องทางการติดต่อ</h2>
 
-        <a href="https://mail.google.com/" target="_blank">
-            <img src="{{ asset('images/gmail.png') }}" alt="Gmail" width="20" height="20">
+        <a href="https://mail.google.com/">
            target="_blank">
             68160303@go.buu.ac.th
         </a>
