@@ -29,12 +29,13 @@ body {
 /* กรอบหลัก */
 .container {
     width: 100%;
-    max-width: 450px;
+    max-width: 650px;
     background: white;
     border: 2px solid black;
     border-radius: 25px;
-    padding: 22px;
+    padding: 28px;
     position: relative;
+    box-sizing: border-box;
 }
 
 /* หัวข้อ */
@@ -53,7 +54,7 @@ body {
 .profile {
     display: grid;
     grid-template-columns: 42% 58%;
-    gap: 12px;
+    gap: 15px;
     align-items: center;
 }
 
@@ -66,39 +67,39 @@ body {
 }
 
 .profile-info h2 {
-    font-size: 29px;
+    font-size: 32px;
     text-align: center;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
 }
 
 .info-box {
     border: 2px solid black;
     border-radius: 18px;
-    padding: 10px;
-    font-size: 17px;
+    padding: 13px;
+    font-size: 19px;
     line-height: 1.7;
 }
 
 /* ส่วนข้อมูลด้านล่าง */
 .section-title {
-    font-size: 27px;
+    font-size: 30px;
     text-align: center;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
 }
 
 .details {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin-top: 18px;
+    gap: 15px;
+    margin-top: 22px;
 }
 
 .detail-box {
     border: 2px solid black;
     border-radius: 18px;
-    padding: 12px;
-    min-height: 115px;
-    font-size: 17px;
+    padding: 15px;
+    min-height: 135px;
+    font-size: 19px;
 }
 
 .detail-box ul {
@@ -119,8 +120,8 @@ body {
 }
 
 .contact h2 {
-    font-size: 27px;
-    margin-bottom: 8px;
+    font-size: 30px;
+    margin-bottom: 10px;
 }
 
 .contact a {
@@ -129,10 +130,10 @@ body {
     margin: auto;
     border: 2px solid black;
     border-radius: 30px;
-    padding: 5px;
+    padding: 8px;
     text-decoration: none;
     color: black;
-    font-size: 18px;
+    font-size: 20px;
     transition: 0.3s;
 }
 
@@ -157,9 +158,15 @@ body {
 }
 
 /* Responsive */
-@media (max-width: 380px) {
+@media (max-width: 600px) {
     .container {
+        max-width: 95%;
         padding: 15px;
+    }
+
+    .profile {
+        grid-template-columns: 40% 60%;
+        gap: 8px;
     }
 
     .profile-info h2,
@@ -171,6 +178,15 @@ body {
     .info-box,
     .detail-box {
         font-size: 15px;
+    }
+
+    .detail-box {
+        padding: 10px;
+        min-height: 110px;
+    }
+
+    .header {
+        font-size: 23px;
     }
 }
 </style>
