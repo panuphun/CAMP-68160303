@@ -241,7 +241,6 @@ body {
         <h2>ช่องทางการติดต่อ</h2>
 
         <a href="https://mail.google.com/">
-           target="_blank">
             68160303@go.buu.ac.th
         </a>
     </div>
